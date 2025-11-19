@@ -1,0 +1,78 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculadora {
+    width: 400px;
+    background-color: black;
+    border: 2px solid grey;
+    border-radius: 10px;
+}
+
+.ventana {
+    border: 1px solid grey;
+    height: 15  0px;
+    margin: 10px;
+    border-radius: 5px;
+    font-size: 30px;
+    text-align: end;
+    background-color: white;
+}
+
+
+.operacion {
+    color: grey;
+    height: 100px;
+    width: 374px;
+    overflow-wrap: break-word;
+}
+
+.respuesta {
+    color: black;
+}
+
+.ladoSuperior {
+    display: flex;
+}
+
+.ladoDerecho {
+    margin-left: 3px;
+    margin-right: 0px;
+}
+
+.botones {
+    margin: 0px 8px;
+}
+
+button {
+    width: 91px;
+    height: 70px;
+    margin: 2px 0px;
+    border-radius: 10px;
+    background-color: rgb(173, 173, 173);
+}
+
+#e {
+    background-color: rgb(158, 76, 76);
+}
+
+#borrarTodo, #enter {
+    width: 187px;
+    background-color: rgb(192, 148, 66);
+}
+
+#mas, #menos, #multiplicar, #dividir {
+    background-color: rgb(71, 151, 71);
+}
+
+.numero, .simbolo, .operador {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.texto {
+    font-size: 12px;
+    font-weight: normal;
+    color: white;
+}

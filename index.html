@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora básica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h3>Calculadora básica</h3>
+    <div class="calculadora">
+        <div class="ventana">            
+            <div class="operacion">0</div>
+            <div class="respuesta">0</div>
+        </div>
+        <div class="botones">
+            <div class="ladoSuperior">
+                <div class="ladoIzquierdo">
+                    <button class="numero" id="7" data-key="55" data-key2="103" onclick="añadirNumero(7);calcular()">7
+                        <div class="texto">tecla: "7"</div>
+                    </button>
+                    <button class="numero" id="8" data-key="56" data-key2="104" onclick="añadirNumero(8);calcular()">8
+                        <div class="texto">tecla: "8"</div>
+                    </button>
+                    <button class="numero" id="9" data-key="57" data-key2="105" onclick="añadirNumero(9);calcular()">9
+                        <div class="texto">tecla: "9"</div>
+                    </button>
+                    <button class="numero" id="4" data-key="52" data-key2="100" onclick="añadirNumero(4);calcular()">4
+                        <div class="texto">tecla: "4"</div>
+                    </button>
+                    <button class="numero" id="5" data-key="53" data-key2="101" onclick="añadirNumero(5);calcular()">5
+                        <div class="texto">tecla: "5"</div>
+                    </button>
+                    <button class="numero" id="6" data-key="54" data-key2="102" onclick="añadirNumero(6);calcular()">6
+                        <div class="texto">tecla: "6"</div>
+                    </button>
+                    <button class="numero" id="1" data-key="49" data-key2="97" onclick="añadirNumero(1);calcular()">1
+                        <div class="texto">tecla: "1"</div>
+                    </button>
+                    <button class="numero" id="2" data-key="50" data-key2="98" onclick="añadirNumero(2);calcular()">2
+                        <div class="texto">tecla: "2"</div>
+                    </button>
+                    <button class="numero" id="3" data-key="51" data-key2="99" onclick="añadirNumero(3);calcular()">3
+                        <div class="texto">tecla: "3"</div>
+                    </button>
+                    <button class="simbolo" id="." data-key="190" data-key2="110" onclick="añadirPunto('.')">.
+                        <div class="texto">tecla: "."</div>
+                    </button>
+                    <button class="numero" id="0" data-key="48" data-key2="96" onclick="añadirCero(0);calcular()">0
+                        <div class="texto">tecla: "0"</div>
+                    </button>
+                    <button class="operador" id="e" data-key="8" onclick="borrar()">Del
+                        <div class="texto">tecla: "bs"</div>
+                    </button>
+                </div>
+                <div class="ladoDerecho">
+                    <button class="simbolo" id="mas" data-key="187" data-key2="107" onclick="añadirSimbolo('+')">+
+                        <div class="texto">tecla: "+"</div>
+                    </button>
+                    <button class="simbolo" id="menos" data-key="189" data-key2="109" onclick="añadirSimbolo('-')">-
+                        <div class="texto">tecla: "-"</div>
+                    </button>
+                    <button class="simbolo" id="multiplicar" data-key="88" data-key2="106" onclick="añadirSimbolo('x')">x
+                        <div class="texto">tecla: "*,x"</div>
+                    </button>
+                    <button class="simbolo" id="dividir" data-key="111" data-key2="68" onclick="añadirSimbolo('/')">/
+                        <div class="texto">tecla: "/,d"</div>
+                    </button>
+                </div>
+    
+            </div>
+            <div class="ladoInferior">
+                <button class="operador" id="borrarTodo" data-key="27" data-key2="46" onclick="borrarTodo()">C
+                    <div class="texto">tecla: "esc,supr"</div>
+                </button>
+                <button class="operador" id="enter" data-key="13" onclick="enter()">=
+                    <div class="texto">tecla: "enter"</div>
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
